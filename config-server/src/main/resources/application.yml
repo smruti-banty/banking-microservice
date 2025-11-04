@@ -1,0 +1,16 @@
+server:
+  port: 8070
+
+spring:
+  application:
+    name: ConfigServer
+  profiles:
+    active: native
+  cloud:
+    config:
+      server:
+        native:
+          search-locations: "classpath:/config"
+
+encrypt:
+  key: 331cf31b3341ef98d144e319fef67010a4e039733ec3eaedd41729b01609627b

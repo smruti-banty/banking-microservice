@@ -1,0 +1,12 @@
+build:
+  version: 5
+
+cards:
+  message: "Find PROD the contact information"
+  contactInfo:
+    name: "Smruti Ranjan Nayak"
+    address: "Odisha, India"
+  onCallSupport:
+    - (666) 999 3334
+    - (111) 222 4440
+    - (777) 444 8889

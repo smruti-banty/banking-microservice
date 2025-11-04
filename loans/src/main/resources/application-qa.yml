@@ -1,0 +1,24 @@
+spring:
+  datasource:
+    url: ${JDBC_URL:jdbc:postgresql://localhost/banty}
+    username: ${JDBC_USERNAME:postgres}
+    password: ${JDBC_PASSWORD:smruti}
+  sql:
+    init:
+      mode: ALWAYS
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+build:
+  version: "2.0"
+
+loans:
+  message: "Find the QA contact information"
+  contactInfo:
+    name: "Smruti Ranjan Nayak"
+    address: "Odisha, India"
+  onCallSupport:
+    - (666) 999 3334
+    - (111) 222 4440
+    - (777) 444 8889
